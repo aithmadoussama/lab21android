@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    android:padding="16dp"
+    android:background="#F8F9FB">
+
+    <!-- Bouton Charger -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnLoadContacts"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Charger les contacts"
+        android:textAllCaps="false"
+        android:textSize="15sp"
+        app:cornerRadius="12dp"
+        android:backgroundTint="#1A73E8"
+        android:textColor="#FFFFFF"
+        app:icon="@android:drawable/ic_menu_upload"
+        app:iconTint="#FFFFFF"
+        app:iconPadding="8dp" />
+
+    <!-- Bouton Sync -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSyncContacts"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Synchroniser vers le serveur"
+        android:textAllCaps="false"
+        android:textSize="15sp"
+        app:cornerRadius="12dp"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#34A853"
+        android:textColor="#FFFFFF"
+        app:icon="@android:drawable/ic_popup_sync"
+        app:iconTint="#FFFFFF"
+        app:iconPadding="8dp" />
+
+    <!-- Champ recherche Google style -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:boxBackgroundMode="outline"
+        app:boxCornerRadiusTopStart="12dp"
+        app:boxCornerRadiusTopEnd="12dp"
+        app:boxCornerRadiusBottomStart="12dp"
+        app:boxCornerRadiusBottomEnd="12dp"
+        app:startIconDrawable="@android:drawable/ic_menu_search">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etKeyword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Rechercher par nom ou numéro"
+            android:textSize="15sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Bouton Rechercher -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSearch"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Rechercher"
+        android:textAllCaps="false"
+        android:textSize="15sp"
+        android:layout_marginTop="10dp"
+        app:cornerRadius="12dp"
+        android:backgroundTint="#FBBC05"
+        android:textColor="#000000"
+        app:icon="@android:drawable/ic_menu_search"
+        app:iconTint="#000000"
+        app:iconPadding="8dp" />
+
+    <!-- Liste contacts -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewContacts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp"
+        android:padding="8dp"
+        android:clipToPadding="false"
+        android:background="#FFFFFF" />
+
+</LinearLayout>
